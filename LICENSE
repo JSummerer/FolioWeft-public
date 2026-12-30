@@ -1,0 +1,51 @@
+FolioWeft Non-Commercial License 1.0
+Copyright (c) 2026 J. Summerer. All rights reserved.
+
+Scope
+
+These terms cover the FolioWeft source code, application, documentation and
+other original material supplied with this license (the Software). They do
+not cover your notes, files or other original content. Third-party components
+remain under their own licenses, including GRDB under its separate MIT license.
+
+Permission
+
+Subject to these terms, the copyright holder grants you a free, non-exclusive,
+non-transferable license to download, install, run, study, build, privately
+modify and make private copies of the Software solely for non-commercial
+personal use, education or non-commercial academic research. Keep this license
+and all copyright notices with your copies, including modified copies.
+
+No commercial use
+
+You may not use any part of the Software, in original or modified form, for
+any direct or indirect commercial purpose. This includes use for commercial
+advantage or financial gain, whether actual or anticipated, even if nobody
+is charged for the Software itself. Examples include internal business use,
+work for an employer or paying client, freelancing, commercial evaluation,
+commercially sponsored research, product development, sales, paid support
+and providing or operating a commercial service. These limits apply equally
+to individuals, companies, educational institutions and nonprofit organizations.
+
+No redistribution
+
+You may not publish, distribute, sublicense, sell, rent, share or otherwise
+make the Software or modified versions available to others, including as
+part of another product or through a hosted service. This does not limit
+rights granted separately by the copyright holder, including any rights
+required to view and fork a public repository on its hosting platform.
+
+Other rights and termination
+
+Any use beyond this license requires prior written permission from the
+copyright holder unless applicable law allows it independently. All rights
+not expressly granted are reserved. The copyright holder may offer other
+terms separately. Your permission under this license ends if you breach
+these terms. If it ends, stop using the Software under this license.
+
+Warranty and liability
+
+This prototype is provided as is, without warranty to the extent permitted
+by law. Use copies of your files and maintain backups. Nothing in these
+terms excludes or limits rights or liability that cannot lawfully be
+excluded or limited.
